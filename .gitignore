@@ -9,5 +9,4 @@ backend/.env
 # Logs
 *.log
 
-# Build
-frontend/build/
+# Build folder
